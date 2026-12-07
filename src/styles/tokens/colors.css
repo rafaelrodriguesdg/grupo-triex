@@ -1,0 +1,14 @@
+/* Cores Documentos Triex. Fonte: tokens.json. Todas sólidas (sem transparência). */
+:root,[data-theme="energia"]{
+--brand-navy:#002048;--brand-green:#3d894b;--brand-green-deep:#3e764c;
+--market-acucar:#346ab1;--market-etanol:#237f45;--market-energia:#ea5b1c;
+--doc-accent:var(--market-energia);
+--surface-paper:#ffffff;--surface-mist:#f1f3f6;
+--text-ink:var(--brand-navy);--text-ink-2:#48566d;--text-ink-3:#626d7f;
+--text-on-dark:#ffffff;--text-on-dark-2:#b8c1cc;
+--line-rule:#dbe0e5;
+--surface-navy:var(--brand-navy);--line-sign:var(--brand-navy);
+}
+[data-theme="grupo"]{--doc-accent:var(--brand-green);--surface-navy:var(--brand-navy);}
+[data-theme="acucar"]{--doc-accent:var(--market-acucar);}
+[data-theme="etanol"]{--doc-accent:var(--market-etanol);}

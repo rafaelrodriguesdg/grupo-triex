@@ -1,0 +1,195 @@
+/* Componentes de interface do Grupo Triex: botões, campos, modal, diálogo e aviso. */
+
+/* ---------- Button ---------- */
+.ui-btn {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: normal;
+  border-radius: var(--ui-radius);
+  border: 1px solid var(--line-rule);
+  background: var(--surface-paper);
+  color: var(--text-ink);
+  padding: 8px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.ui-btn:hover { border-color: var(--brand-navy); }
+.ui-btn--primary { color: #ffffff; background: var(--brand-navy); border-color: var(--brand-navy); }
+.ui-btn--primary:hover { background: var(--ui-navy-hover); border-color: var(--brand-navy); }
+.ui-btn--outline { border-color: var(--brand-navy); }
+.ui-btn--outline:hover { background: var(--surface-mist); }
+.ui-btn--compact { padding: 7px 12px; }
+.ui-btn--compact.ui-btn--primary { padding: 7px 14px; }
+.ui-btn--small { font-size: 12px; padding: 6px 10px; }
+.ui-btn--toolbar { font-size: 12px; padding: 7px 10px; }
+.ui-btn__count { font-size: 11px; color: var(--text-ink-3); }
+
+/* ---------- TextButton ---------- */
+.ui-textbtn {
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-ink-2);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+.ui-textbtn:hover { color: var(--brand-navy); text-decoration: underline; }
+.ui-textbtn--strong { color: var(--text-ink); }
+.ui-textbtn--strong:hover { text-decoration: underline; }
+
+/* ---------- DashedButton ---------- */
+.ui-dashed {
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-ink);
+  background: var(--surface-paper);
+  border: 1px dashed var(--text-ink-3);
+  border-radius: var(--ui-radius);
+  padding: 8px;
+  cursor: pointer;
+}
+.ui-dashed:hover { border-color: var(--brand-navy); border-style: solid; }
+.ui-dashed--block { width: 100%; font-size: 13px; padding: 10px; }
+
+/* ---------- IconButton ---------- */
+.ui-iconbtn {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ui-radius);
+  background: transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-ink-2);
+}
+.ui-iconbtn:hover { background: var(--surface-paper); }
+
+/* ---------- Field ---------- */
+.ui-field { display: flex; flex-direction: column; gap: 6px; }
+.ui-field__label { font-size: 12px; color: var(--text-ink-3); }
+.ui-field__help { font-size: 12px; line-height: 1.45; color: var(--text-ink-3); }
+
+.ui-input,
+.ui-textarea,
+.ui-select {
+  width: 100%;
+  font: inherit;
+  font-size: 13px;
+  color: var(--text-ink);
+  background: var(--surface-paper);
+  border: 1px solid var(--line-rule);
+  border-radius: var(--ui-radius);
+  padding: 8px 10px;
+  outline: none;
+}
+.ui-input:focus,
+.ui-textarea:focus { border-color: var(--brand-navy); }
+.ui-input:focus-visible,
+.ui-textarea:focus-visible { outline: none; }
+.ui-textarea { line-height: 1.5; resize: vertical; }
+.ui-select { cursor: pointer; }
+.ui-select--strong { font-weight: 500; }
+.ui-input--strong { font-weight: 500; }
+
+.ui-check { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px; color: var(--text-ink); }
+.ui-check input { width: 16px; height: 16px; margin: 0; accent-color: var(--brand-navy); cursor: pointer; }
+
+/* ---------- Tabs ---------- */
+.ui-tabs { display: flex; gap: 14px; }
+.ui-tab {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-ink-3);
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 6px 0;
+  cursor: pointer;
+}
+.ui-tab:hover { color: var(--text-ink); }
+.ui-tab[aria-selected='true'] { color: var(--text-ink); border-bottom-color: var(--doc-accent); }
+
+/* ---------- Marcadores ---------- */
+.ui-marker { font-size: 11px; font-weight: 500; color: var(--text-ink); border-bottom: 2px solid var(--doc-accent); }
+.ui-chip { font-size: 12px; color: var(--text-ink); background: var(--surface-mist); border-radius: var(--ui-radius); padding: 3px 8px; }
+.ui-callout { background: var(--surface-mist); border-radius: var(--ui-radius); padding: 12px 14px; font-size: 12px; line-height: 1.5; color: var(--text-ink-2); }
+.ui-callout strong { font-weight: 500; color: var(--text-ink); }
+
+/* ---------- Modal ---------- */
+.ui-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: var(--ui-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.ui-overlay--top { z-index: 80; }
+.ui-modal {
+  background: var(--surface-paper);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--ui-radius-modal);
+  overflow: hidden;
+}
+.ui-modal__head {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid var(--line-rule);
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+}
+.ui-modal__title { margin: 0; font-size: 18px; font-weight: 500; letter-spacing: -0.02em; }
+.ui-modal__desc { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-ink-3); }
+.ui-modal__close { padding: 4px 0; }
+.ui-modal__bar { padding: 12px 24px; background: var(--surface-mist); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.ui-modal__body { flex: 1; min-height: 0; overflow-y: auto; }
+.ui-modal__foot { padding: 14px 24px; border-top: 1px solid var(--line-rule); display: flex; justify-content: flex-end; gap: 8px; }
+.ui-modal__foot--split { justify-content: space-between; }
+
+/* ---------- Lista em linhas (presets, biblioteca) ---------- */
+.ui-row { display: flex; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line-rule); }
+.ui-row__main { flex: 1; min-width: 0; }
+.ui-row__title { display: flex; gap: 10px; align-items: baseline; }
+.ui-row__name { font-size: 14px; font-weight: 500; }
+.ui-row__meta { font-size: 12px; color: var(--text-ink-3); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ui-row__actions { display: flex; gap: 14px; flex-shrink: 0; }
+
+/* ---------- Dialog ---------- */
+.ui-dialog { max-width: 440px; }
+.ui-dialog__body { padding: 20px 24px 4px; }
+.ui-dialog__title { margin: 0; font-size: 16px; font-weight: 500; letter-spacing: -0.01em; }
+.ui-dialog__msg { margin: 8px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-ink-2); white-space: pre-line; }
+.ui-dialog__input { margin-top: 14px; }
+.ui-dialog__foot { padding: 18px 24px 20px; display: flex; justify-content: flex-end; gap: 8px; }
+
+/* ---------- Toast ---------- */
+.ui-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 90;
+  background: var(--brand-navy);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 16px;
+  border-radius: var(--ui-radius);
+}

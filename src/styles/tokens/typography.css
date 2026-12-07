@@ -1,0 +1,65 @@
+/* Tipografia: só Roboto 400 e 500. Tamanhos em pt (tokens.json traz o px a 96 dpi). */
+:root{
+
+--font-sans:Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
+
+--weight-regular:400; /* @kind font */
+--weight-medium:500; /* @kind font */
+
+--doc-display:28pt; /* @kind font */
+--doc-display-lh:1.05; /* @kind font */
+--doc-display-ls:-0.03em; /* @kind font */
+
+--doc-title:18pt; /* @kind font */
+--doc-title-lh:1.15; /* @kind font */
+--doc-title-ls:-0.02em; /* @kind font */
+
+--doc-h2:11pt; /* @kind font */
+--doc-h2-lh:1.3; /* @kind font */
+--doc-h2-ls:-0.005em; /* @kind font */
+
+--doc-h3:9.5pt; /* @kind font */
+--doc-h3-lh:1.35; /* @kind font */
+
+--doc-lead:11pt; /* @kind font */
+--doc-lead-lh:1.5; /* @kind font */
+
+--doc-body:9.5pt; /* @kind font */
+--doc-body-lh:1.5; /* @kind font */
+
+--doc-clause:8.5pt; /* @kind font */
+--doc-clause-lh:1.45; /* @kind font */
+
+--doc-meta:8pt; /* @kind font */
+--doc-meta-lh:1.4; /* @kind font */
+
+--doc-label:7.5pt; /* @kind font */
+--doc-label-lh:1.3; /* @kind font */
+--doc-label-ls:0.01em; /* @kind font */
+
+--doc-legal:7pt; /* @kind font */
+--doc-legal-lh:1.4; /* @kind font */
+
+--doc-figure:14pt; /* @kind font */
+--doc-figure-lh:1.1; /* @kind font */
+--doc-figure-ls:-0.01em; /* @kind font */
+/* aliases semânticos */
+
+--text-title:var(--doc-title); /* @kind font */
+--text-section:var(--doc-h2); /* @kind font */
+--text-body:var(--doc-body); /* @kind font */
+--text-label:var(--doc-label); /* @kind font */
+/* linguagem faixas (Ficha Cadastral 01) */
+--faixa-hero-title:30pt; /* @kind font */
+--faixa-hero-label:9pt; /* @kind font */
+--faixa-section-title:15pt; /* @kind font */
+--faixa-header-title:11pt; /* @kind font */
+--faixa-header-meta:9pt; /* @kind font */
+--faixa-label:8.5pt; /* @kind font */
+--faixa-value:10pt; /* @kind font */
+--faixa-key:13pt; /* @kind font */
+--faixa-code:12pt; /* @kind font */
+--faixa-muted:9pt; /* @kind font */
+--faixa-contact-area:9.5pt; /* @kind font */
+--faixa-footer:8.5pt; /* @kind font */
+}

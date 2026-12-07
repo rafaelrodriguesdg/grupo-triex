@@ -1,0 +1,38 @@
+/* Entrada global: tokens do design system Grupo Triex + base da aplicação. */
+@import './tokens/fonts.css';
+@import './tokens/colors.css';
+@import './tokens/typography.css';
+
+:root {
+  /* Tokens de interface (telas do gerador). */
+  --ui-navy-hover: #0b3470;
+  --ui-overlay: rgba(0, 32, 72, 0.45);
+  --ui-radius: 4px;
+  --ui-radius-modal: var(--radius-doc, 6px);
+  --ui-font-mono: ui-monospace, Menlo, Consolas, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--surface-mist);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--text-ink);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--brand-navy); }
+a:hover { color: var(--ui-navy-hover); }
+
+button, input, select, textarea { font: inherit; }
+
+:focus-visible { outline: 2px solid var(--brand-navy); outline-offset: 2px; }
